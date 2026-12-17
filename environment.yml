@@ -13,8 +13,12 @@ dependencies:
   # data
   - pandas
   - numpy
+  - requests
+  - pyarrow  # parquet
   - dask-ml
   - ydata-profiling
+  # maps
+  - geopandas
   # interactive
   - ipykernel
   # plots
@@ -23,3 +27,4 @@ dependencies:
   - glum
   - lightgbm
   - scikit-learn
+  - dalex
